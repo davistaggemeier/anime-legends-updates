@@ -1,6 +1,6 @@
 {
   "app_name": "Anime Legends Card Game",
-  "package_id": "com.davistaggemeier.animelegends",
+  "package_id": "com.animelegends.cardgame",
   "platform": "android",
   "channel": "stable",
   "latest_version": "0.0.0",

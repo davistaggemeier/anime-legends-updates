@@ -1,6 +1,6 @@
 # Anime Legends — Atualizações Android
 
-Este repositório é o canal público de distribuição de atualizações do **Anime Legends Card Game**.
+Este repositório é o canal público planejado para distribuir APKs Android do **Anime Legends Card Game**. O Application ID foi confirmado no projeto Android como `com.animelegends.cardgame`.
 
 ## Endpoints
 
@@ -30,7 +30,9 @@ O canal está configurado, mas **nenhuma atualização Android foi publicada ain
 
 ## Integração no aplicativo
 
-O aplicativo Android precisa consultar periodicamente o manifesto pela URL raw de `version.json`, comparar `version_code` com o código instalado e apresentar a atualização ao usuário. A consulta ao manifesto, sozinha, **não instala** o APK: o app ainda precisa implementar o fluxo de download, validação e instalação Android, incluindo a autorização do usuário para instalar apps dessa fonte quando exigida.
+Este manifesto ainda não está ligado ao aplicativo: o app precisa consultar periodicamente a URL raw de `version.json`, comparar `version_code` com o código instalado e implementar o fluxo de download, validação e instalação Android. A consulta ao manifesto, sozinha, **não instala** o APK.
+
+**Importante:** o projeto `anime-legends-android` já documenta outro mecanismo para atualizações do conteúdo web (HTML/CSS/JS e recursos) via Capgo OTA. Esse mecanismo é separado deste canal de APKs. Alterações nativas do Android exigem um novo APK.
 
 ## Segurança e publicação
 
